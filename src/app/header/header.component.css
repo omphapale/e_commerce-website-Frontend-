@@ -1,0 +1,11 @@
+div img{
+    border-radius: 45%;
+}
+.nav-item{
+    font-weight: bold;
+    color: dimgrey;
+    font-family: cursive;
+}
+.navbar-brand{
+    font-family: cursive;
+}
